@@ -1,3 +1,7 @@
+# BiocTestPackage3 1.2.0
+
+- Version bump for Bioconductor 3.24 release.
+
 # BiocTestPackage3 1.1.0
 
 - New function `scaleDummy()`.

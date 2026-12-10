@@ -1,7 +1,7 @@
 Package: BiocTestPackage3
 Type: Package
 Title: Dummy Package for Testing Bioconductor Infrastructure
-Version: 1.1.0
+Version: 1.2.0
 Authors@R:
     person("Lori", "Shepherd", role = c("aut", "cre"),
            email = "lori.shepherd@roswellpark.org")
