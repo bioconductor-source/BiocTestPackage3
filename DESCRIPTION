@@ -1,0 +1,22 @@
+Package: BiocTestPackage3
+Type: Package
+Title: Dummy Package for Testing Bioconductor Infrastructure
+Version: 1.0.0
+Authors@R:
+    person("Lori", "Shepherd", role = c("aut", "cre"),
+           email = "lori.shepherd@roswellpark.org")
+Description: A dummy package with no scientific relevance. It exists only to
+    exercise Bioconductor build, check, and GitHub repository infrastructure.
+    It provides a handful of trivial functions operating on numeric vectors,
+    unit tests, and a vignette.
+License: Artistic-2.0
+Encoding: UTF-8
+Depends: R (>= 4.5.0)
+Imports: stats
+Suggests: BiocStyle, knitr, rmarkdown, testthat (>= 3.0.0)
+VignetteBuilder: knitr
+biocViews: Software, Infrastructure
+URL: https://github.com/bioconductor-source/BiocTestPackage3
+BugReports: https://github.com/bioconductor-source/BiocTestPackage3/issues
+Config/testthat/edition: 3
+RoxygenNote: 7.3.2

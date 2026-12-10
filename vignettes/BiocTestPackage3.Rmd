@@ -1,0 +1,58 @@
+---
+title: "Introduction to BiocTestPackage3"
+author:
+- name: Lori Shepherd
+  affiliation: Roswell Park Comprehensive Cancer Center
+date: "`r Sys.Date()`"
+output:
+  BiocStyle::html_document:
+    toc: true
+vignette: >
+  %\VignetteIndexEntry{Introduction to BiocTestPackage3}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r setup, include = FALSE}
+knitr::opts_chunk$set(collapse = TRUE, comment = "#>")
+```
+
+# Introduction
+
+`r Biocpkg("BiocTestPackage3")` is a dummy package with **no scientific relevance**. It
+exists solely to test Bioconductor build infrastructure and GitHub repository
+settings.
+
+# Installation
+
+```{r install, eval = FALSE}
+if (!requireNamespace("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+BiocManager::install("BiocTestPackage3")
+```
+
+# Usage
+
+```{r load}
+library(BiocTestPackage3)
+```
+
+## Adding vectors
+
+```{r add}
+dummyAdd(1:3, 4:6)
+```
+
+## Summarizing a vector
+
+```{r summarize}
+set.seed(123)
+x <- rnorm(20)
+summarizeDummy(x)
+```
+
+# Session information
+
+```{r sessionInfo}
+sessionInfo()
+```
