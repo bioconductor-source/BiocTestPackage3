@@ -57,6 +57,12 @@ summarizeDummy(x)
 scaleDummy(x, lower = 0, upper = 10)
 ```
 
+## A text report
+
+```{r report}
+dummyReport(x)
+```
+
 # Session information
 
 ```{r sessionInfo}
