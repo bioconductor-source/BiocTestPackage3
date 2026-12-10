@@ -51,6 +51,12 @@ x <- rnorm(20)
 summarizeDummy(x)
 ```
 
+## Rescaling a vector
+
+```{r scale}
+scaleDummy(x, lower = 0, upper = 10)
+```
+
 # Session information
 
 ```{r sessionInfo}
